@@ -1,4 +1,4 @@
-// Cutbank Summer: all game content. Every make, model, person and place is invented.
+// Rodtastic: all game content. Every make, model, person and place is invented.
 const ENGINES={
  h6:{n:'Halcyon 223 Six',mk:'Halcyon',cyl:6,size:1,hp:112,red:4500,kg:210,p:70},
  h292:{n:'Halcyon 292 V8',mk:'Halcyon',cyl:8,size:1,hp:195,red:5200,kg:250,p:240},
@@ -104,8 +104,8 @@ const RIVALS=[
  {id:'cleve',n:'Cleveland Marsh',look:['#6e4429','#15100e','flat','#e5641f','shades'],m:'whistler',c:11,e:'h391',up:['ex2','in4','c4x','cam2','ig1','r39','t2','s3','tr4','bk2'],sk:.88,road:1,cash:480,rep:62,q:['Back from two years overseas. Been thinking about this road.','I like the turn by the water tower. You will not.'],w:'All right, all right. You can drive.',l:'Breathe out in the corners. It helps.'},
  {id:'hank',n:'Hank Tolliver',look:['#e3a67c','#8d8d8d','cap','#2f6f45','beard'],m:'cavalcade',c:4,e:'b432',up:['ex3','in24','c24','cam2','ig1','r43','t3','s2','ta3'],sk:.86,cash:620,rep:78,q:['I have been doing this since before you could reach the pedals.','Cutouts are open. Cover your ears.'],w:'Hm. Kid can wrench.',l:'Old age and treachery, son.'},
  {id:'vivian',n:'Vivian Cho',look:['#efc6a0','#17120f','flip','#6a2a62','shades'],m:'sparrow',c:9,e:'k364',up:['ex2','in4','c4x','cam2','hd1','ig2','r39','t2','s3','tr4c','bk2'],sk:.93,road:1,cash:750,rep:95,q:['I did the maths on your car. It was a short sum.','State college, engineering. This is my lab.'],w:'I will need to revise my model.',l:'As calculated.'},
- {id:'brock',n:'Brock Halloran',look:['#f0c19c','#d6a13d','crew','#eef0ec','shades'],m:'thunder',c:5,e:'w444',up:['ex3','in24','c24','cam3','hd1','ig2','r43','t3','s2','tr4c'],sk:.91,cash:1000,rep:115,q:['Brand new, paid for, and pointed at you.','I run second in this town. I do not plan to run third.'],w:'You better beat her, then. Somebody should.',l:'Back of the line, sport.'},
- {id:'duchess',n:'Dolores "Duchess" Vance',look:['#e9bb96','#e8e6e2','bee','#23252b','scarf'],m:'nightjar',c:4,e:'k418',up:['ex3','in24','c24','cam2','hd1','ig2','r39','t2','s3','tr4c','bk2'],sk:.94,cash:2000,rep:140,q:['Every summer somebody asks. Every fall I drive them home.','The strip first, sweetheart. Then the road. Then the pink slip.'],w:'Take care of her. She pulls left when she is sad.',l:'Next summer, sweetheart.'}
+ {id:'brock',n:'Brock Halloran',look:['#f0c19c','#d6a13d','crew','#eef0ec','shades'],m:'thunder',c:5,e:'w444',up:['ex3','in24','c24','cam3','hd1','ig2','r43','t3','s2','tr4c'],sk:.91,cash:1000,rep:115,q:['Brand new, paid for, and pointed at you.','I run second in this town. I do not plan to run third.'],w:'You better beat him, then. Somebody should.',l:'Back of the line, sport.'},
+ {id:'kingpin',n:'Royce "Kingpin" Vance',look:['#e9bb96','#d9d9d6','pomp','#23252b','scarf'],m:'nightjar',c:4,e:'k418',up:['ex3','in24','c24','cam2','hd1','ig2','r39','t2','s3','tr4c','bk2'],sk:.94,cash:2000,rep:140,q:['Every summer somebody asks. Every fall I drive them home.','The strip first, kid. Then the road. Then the pink slip.'],w:'Take care of her. She pulls left when she is sad.',l:'Next summer, kid.'}
 ];
-const RANKS=[[0,'New in town'],[12,'Familiar face'],[30,'Street regular'],[55,'Hot shoe'],[90,'Local legend'],[140,'Contender'],[999,'Queen-beater']];
+const RANKS=[[0,'New in town'],[12,'Familiar face'],[30,'Street regular'],[55,'Hot shoe'],[90,'Local legend'],[140,'Contender'],[999,'Kingpin-beater']];
 const JOBS={engine:3,intake:1,carb:1,cam:2.5,heads:2.5,exhaust:1.5,ign:.5,trans:2.5,rear:2,tires:.5,shocks:1.5,brakes:1};

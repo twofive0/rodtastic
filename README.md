@@ -1,4 +1,4 @@
-# Cutbank Summer
+# Rodtastic
 
 An original hot rod game set in Juniper Falls, USA, in the summer of 1968. Buy cars from the
 newspaper, build and tune them, and race the locals for cash or pink slips before Labor Day.

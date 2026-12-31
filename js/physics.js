@@ -76,4 +76,4 @@ function carValue(c){const M=MODELS[c.m];let v=M.p*(1-.65*c.body);if(c.eng){cons
 const partValue=p=>p.eng?Math.round(ENGINES[p.id].p*(1-.7*p.wear)):Math.round(PARTS[p.id].p*(1-.75*p.wear));
 const carName=c=>`'${String(MODELS[c.m].y).slice(2)} ${MODELS[c.m].mk} ${MODELS[c.m].n}`;
 const partName=p=>p.eng?ENGINES[p.id].n:PARTS[p.id].n;
-const rivalCar=R=>{const c=makeCar(R.m,{e:R.e,up:R.up,c:R.c,wear:.06,tuned:1,psi:R.road?30:26});c.wheels=R.rep>30?2:R.rep>10?1:0;c.trim=R.id==='buzz'?2:R.id==='brock'||R.id==='cleve'?1:R.id==='ray'?3:0;c.scoop=R.rep>60&&R.id!=='duchess'?1:0;return c};
+const rivalCar=R=>{const c=makeCar(R.m,{e:R.e,up:R.up,c:R.c,wear:.06,tuned:1,psi:R.road?30:26});c.wheels=R.rep>30?2:R.rep>10?1:0;c.trim=R.id==='buzz'?2:R.id==='brock'||R.id==='cleve'?1:R.id==='ray'?3:0;c.scoop=R.rep>60&&R.id!=='kingpin'?1:0;return c};
